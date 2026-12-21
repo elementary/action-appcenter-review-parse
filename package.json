@@ -22,7 +22,7 @@
     "@semantic-release/git": "^12.0.0",
     "@semantic-release/github": "^13.0.0",
     "@semantic-release/release-notes-generator": "^15.0.1",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "semantic-release": "^26.0.2"
   },
   "release": {
