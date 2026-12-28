@@ -23,7 +23,7 @@
     "@semantic-release/github": "^13.0.2",
     "@semantic-release/release-notes-generator": "^15.0.1",
     "@vercel/ncc": "^0.45.1",
-    "semantic-release": "^26.0.2"
+    "semantic-release": "^26.0.3"
   },
   "release": {
     "branches": [
